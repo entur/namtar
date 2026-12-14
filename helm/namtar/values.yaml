@@ -12,7 +12,7 @@ resources:
 
 
 tmpDirectory:
-  path: /home/appuser/tmp
+  path: /tmp/netex-tmp
 
 configMapMount:
    name: namtar-config
