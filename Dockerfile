@@ -1,8 +1,5 @@
-FROM bellsoft/liberica-openjdk-alpine:21.0.13.0.3-5
-RUN apk update && apk upgrade && apk add --no-cache tini
+FROM gcr.io/distroless/java21-debian13:nonroot@sha256:249e69f52732caa6fe4d316fbad209a624ca9652f9c3f61a0dfc91105bdee0e3
 WORKDIR /deployments
 COPY target/namtar-*-SNAPSHOT.jar namtar.jar
-RUN addgroup appuser && adduser --disabled-password appuser --ingroup appuser
-USER appuser
 EXPOSE 8080
-CMD [ "/sbin/tini", "--", "java", "-jar", "namtar.jar" ]
+ENTRYPOINT [ "java", "-jar", "namtar.jar" ]
