@@ -138,7 +138,7 @@
         <dependency>
             <groupId>io.confluent</groupId>
             <artifactId>kafka-avro-serializer</artifactId>
-            <version>7.3.2</version>
+            <version>8.4.1</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.slf4j</groupId>
