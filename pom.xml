@@ -33,7 +33,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <!-- versions for use in mvn plugins as we cannot inherit them from a BOM -->
-        <spring-boot-plugin.version>2.6.6</spring-boot-plugin.version>
+        <spring-boot-plugin.version>4.2.1</spring-boot-plugin.version>
         <spring-boot.version>2.6.6</spring-boot.version>
 
         <camel-version>3.20.3</camel-version>
