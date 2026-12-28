@@ -6,25 +6,25 @@
 # Same file in every repo: comment out the ecosystems the repo does not use.
 version: 2
 updates:
-  #   - package-ecosystem: "github-actions"
-  #     directories: ["/", "/.github/actions/*"]
-  #     schedule:
-  #       interval: "weekly"
-  #       day: "monday"
-  #       time: "06:00"
-  #       timezone: "Europe/Oslo"
-  #     open-pull-requests-limit: 100
-  #     groups:
-  #       minor-and-patch:
-  #         applies-to: "version-updates"
-  #         patterns: ["*"]
-  #         update-types: ["minor", "patch"]
-  #     cooldown:
-  #       default-days: 4
-  #       exclude: ["entur/*"]
-  #     commit-message:
-  #       prefix: "chore"
-  #       include: "scope"
+  - package-ecosystem: "github-actions"
+    directories: ["/", "/.github/actions/*"]
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Oslo"
+    open-pull-requests-limit: 100
+    groups:
+      minor-and-patch:
+        applies-to: "version-updates"
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    cooldown:
+      default-days: 4
+      exclude: ["entur/*"]
+    commit-message:
+      prefix: "chore"
+      include: "scope"
 
   #   - package-ecosystem: "gradle"
   #     directories: ["/"]
@@ -46,25 +46,25 @@ updates:
   #       prefix: "chore"
   #       include: "scope"
 
-  #   - package-ecosystem: "maven"
-  #     directories: ["/"]
-  #     schedule:
-  #       interval: "weekly"
-  #       day: "monday"
-  #       time: "06:00"
-  #       timezone: "Europe/Oslo"
-  #     open-pull-requests-limit: 100
-  #     groups:
-  #       minor-and-patch:
-  #         applies-to: "version-updates"
-  #         patterns: ["*"]
-  #         update-types: ["minor", "patch"]
-  #     cooldown:
-  #       default-days: 4
-  #       exclude: ["org.entur*", "org.rutebanken*"]
-  #     commit-message:
-  #       prefix: "chore"
-  #       include: "scope"
+  - package-ecosystem: "maven"
+    directories: ["/"]
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Oslo"
+    open-pull-requests-limit: 100
+    groups:
+      minor-and-patch:
+        applies-to: "version-updates"
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    cooldown:
+      default-days: 4
+      exclude: ["org.entur*", "org.rutebanken*"]
+    commit-message:
+      prefix: "chore"
+      include: "scope"
 
   #   - package-ecosystem: "npm"
   #     directories: ["/"]
@@ -145,6 +145,10 @@ updates:
   #       time: "06:00"
   #       timezone: "Europe/Oslo"
   #     open-pull-requests-limit: 100
+  #     # entur/terraform-google-cloud-storage needs kubernetes ~> 2.0.
+  #     ignore:
+  #       - dependency-name: "hashicorp/kubernetes"
+  #         update-types: ["version-update:semver-major"]
   #     cooldown:
   #       default-days: 4
   #     commit-message:
