@@ -34,7 +34,7 @@
 
         <!-- versions for use in mvn plugins as we cannot inherit them from a BOM -->
         <spring-boot-plugin.version>2.6.6</spring-boot-plugin.version>
-        <spring-boot.version>2.6.6</spring-boot.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
 
         <camel-version>3.20.3</camel-version>
         <entur.helpers.version>1.0.80</entur.helpers.version>
